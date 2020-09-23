@@ -7,11 +7,13 @@
 </div>
 
 ## Diagrama de blocos do sistema
+
    O diagrama de blocos demonstrado na figura abaixo apresenta as subetapas e o relacionamento entre as mesmas do projeto proposto.
 
 ![Diagrama](C:/Users/jgh88/Downloads/draw.jpg)
 
 ## Cronograma
+
    O cronograma de desenvolvimento do projeto foi baseado no calendário da disciplina e considerou o tempo necessário para o desenvolvimento de cada etapa.
 
 | Tarefas/Semanas    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
