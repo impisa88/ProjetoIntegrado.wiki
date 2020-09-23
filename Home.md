@@ -1,9 +1,11 @@
 # Projeto Trena Ultrassonica
 
 ## Proposta
-<div style="text-align: right">
+
+<div style="text-align: justify">
    A proposta do projeto é desenvolver uma trena digital a partir de ultrassons permitindo medidas nem necessidade de toque e mais precisão. A proposta é fazer o controle das medições com um microcontrolador ESP32. A demonstração inicial das medições será realizada a partir de um display conectado ao microcontrolador e posteriormente será implementado uma rede MQTT para conexão do medidor a um aplicativo. Além da leitura e registro de valores, a proposta é realizar um ajuste via software do sistema. 
 </div>
+
 ## Diagrama de blocos do sistema
    O diagrama de blocos demonstrado na figura abaixo apresenta as subetapas e o relacionamento entre as mesmas do projeto proposto.
 
