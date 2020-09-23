@@ -6,5 +6,5 @@
 
 ## Diagrama de blocos do sistema
 
-![Diagrama](file:///C:/Users/jgh88/Downloads/draw.jpg)
+![Diagrama](C:/Users/jgh88/Downloads/draw.jpg)
 
