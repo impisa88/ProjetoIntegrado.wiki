@@ -13,7 +13,7 @@
    O cronograma de desenvolvimento do projeto foi baseado no calend ́ario da disciplina e con-siderou o tempo necess ́ario para o desenvolvimento de cada etapa.
 
   Tarefas/Semanas    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  -------------------------------------------------
+  -------------------|-----------------------------
   Circuito RX e TX   | x | x | x | x |   |   |   |   |
   Firmware ESP32     |   | x | x | x |   |   |   |   |
   Calibração         | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
