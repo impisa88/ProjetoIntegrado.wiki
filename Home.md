@@ -12,13 +12,13 @@
 ## Cronograma
    O cronograma de desenvolvimento do projeto foi baseado no calend ́ario da disciplina e con-siderou o tempo necess ́ario para o desenvolvimento de cada etapa.
 
-  Tarefas/Semanas    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  ----------------------------------------------------
-  Circuito RX e TX   | x | x | x | x |   |   |   |   |
-  ----------------------------------------------------
-  Firmware ESP32     |   | x | x | x |   |   |   |   |
-  Calibração         | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  Implementação MQTT | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  Implementação App  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  Testes e Medidas   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-  Relatório          | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |Tarefas/Semanas    | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |----------------------------------------------------
+  |Circuito RX e TX   | x | x | x | x |   |   |   |   |
+  |----------------------------------------------------
+  |Firmware ESP32     |   | x | x | x |   |   |   |   |
+  |Calibração         | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |Implementação MQTT | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |Implementação App  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |Testes e Medidas   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+  |Relatório          | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
